@@ -14,3 +14,9 @@ sudo docker compose down
 
 
 for reference --> https://github.com/louislam/uptime-kuma/tree/master?tab=readme-ov-file
+
+
+
+Setup 
+
+gave basic details and monitoring page for the Kalibre.ai (production) website and integrated the telegram notification 
